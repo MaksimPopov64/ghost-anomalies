@@ -17,7 +17,6 @@ export function SpiritsList() {
     type: 'error' | 'success';
   } | null>(null);
 
-  // Подключаем real-time обновления
   useSpiritsEvents();
 
   const { activeSpirits, capturedSpirits } = useMemo(() => {

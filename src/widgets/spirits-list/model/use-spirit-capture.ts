@@ -10,7 +10,6 @@ export function useSpiritCapture() {
     onMutate: async (id) => {
       await queryClient.cancelQueries({ queryKey: ['spirits'] });
       const previousSpirits = queryClient.getQueryData<Spirit[]>(['spirits']);
-      // Optimistic update
       queryClient.setQueryData<Spirit[]>(['spirits'], (old = []) =>
         old.map((spirit) =>
           spirit.id === id

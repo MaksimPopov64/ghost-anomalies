@@ -13,7 +13,6 @@ const spiritSchema = z.object({
 
 export async function POST() {
   try {
-    // Сбрасываем все духи до начального состояния
     const spirits = resetSpirits();
 
     const validatedSpirits = spirits.map((spirit) =>

@@ -28,7 +28,6 @@ export async function POST(
       );
     }
 
-    // 30% вероятность ошибки
     if (Math.random() < 0.3) {
       return NextResponse.json(
         { error: 'Capture failed: Spirit escaped!' },

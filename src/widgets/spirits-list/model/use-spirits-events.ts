@@ -12,7 +12,6 @@ export function useSpiritsEvents() {
       const data = JSON.parse(event.data);
 
       if (data.type === 'threatLevelUpdate') {
-        // Обновляем кэш TanStack Query
         queryClient.setQueryData<Spirit[]>(['spirits'], (old = []) =>
           old.map((spirit) =>
             spirit.id === data.spirit.id ? data.spirit : spirit

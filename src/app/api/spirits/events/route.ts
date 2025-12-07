@@ -17,7 +17,6 @@ export async function GET(request: NextRequest) {
         controller.enqueue(encoder.encode(message));
       };
 
-  
       const spirits = getSpirits();
       sendEvent({ type: 'initial', spirits });
       
